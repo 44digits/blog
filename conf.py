@@ -938,7 +938,7 @@ IMAGE_FOLDERS = {'images': 'images'}
 # Used to create favicon link like this:
 # <link rel="name" href="file" sizes="size"/>
 FAVICONS = (
-     ("icon", "/favicon.ico", "40x40"),
+     ("icon", "/files/icons/favicon.ico", "40x40"),
 #     ("icon", "/icon_128x128.png", "128x128"),
 )
 
