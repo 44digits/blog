@@ -28,6 +28,6 @@ Thanks for reading!
 &nbsp;
 [<img src="/files/icons/github_icon.png" alt="GitHub" width="40"/>](https://github.com/44digits)
 &nbsp;
-<a href="#" data-contact="YmxvZ0A0NGRpZ2l0cy5jb20=" onfocus="this.href = 'mailto:' + atob(this.dataset.contact)" >
+<a href="#" data-contact="YmxvZ0A0NGRpZ2l0cy5jb20=" onfocus="this.href = 'mailto:' + atob(this.dataset.contact)" onclick="this.href = 'mailto:' + atob(this.dataset.contact)" >
 <img src="/files/icons/mail_icon.png" alt="Email" width="40"/>
 </a>
