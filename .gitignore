@@ -5,3 +5,4 @@ output
 44digits.github.io/
 *.db
 .venv/
+nikola.bash_history
